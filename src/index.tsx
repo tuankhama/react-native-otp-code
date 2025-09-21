@@ -1,3 +1,8 @@
-export function multiply(a: number, b: number): number {
-  return a * b;
-}
+export { createTheme, defaultTheme, OtpInput } from './OtpInput';
+export type {
+  OtpInputProps,
+  OtpInputRef,
+  OtpInputTheme,
+  OtpInputType
+} from './OtpInput';
+
